@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Histoire, dates clés et valeurs de la Brasserie Nationale d’Haïti.">
+    <title>À propos – BRANA</title>
+
+    <script>document.documentElement.dataset.bsTheme = localStorage.getItem('theme') || 'light';</script>
+
+    <!-- Bootstrap, icônes, police et feuille de style -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <header class="sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-brana">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">BRANA</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+                        aria-expanded="false" aria-label="Ouvrir le menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="apropos.html">À propos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="services.html">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="projets.html">Projets</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex gap-2 ms-lg-3 mt-3 mt-lg-0">
+                        <button id="boutonLangue" class="btn btn-sm btn-outline-light" type="button" aria-label="Changer de langue">KR</button>
+                        <button id="boutonTheme" class="btn btn-sm btn-outline-light" type="button" aria-label="Mode clair ou sombre"><i class="bi bi-moon-fill"></i></button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <h1>À propos de BRANA</h1>
+                <p class="lead mb-0">Plus de cinquante ans de brassage en Haïti.</p>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row gy-4">
+                    <div class="col-lg-6">
+                        <h2>Notre histoire</h2>
+                        <p>La BRANA (Brasserie Nationale d’Haïti) est une entreprise haïtienne fondée en 1973 par Michael Madsen. Elle est spécialisée dans la production et la distribution de boissons. 
+                            À ses débuts, elle produisait principalement des boissons gazeuses. </p>
+                        <p>En 1976, elle lance la bière Prestige, qui devient rapidement une marque très populaire en Haïti.</p> 
+                            <p>En 1985, le groupe néerlandais Heineken entre dans son capital. Au fil des années, la BRANA développe ses activités et diversifie ses produits.</p>
+                            Elle commercialise plusieurs marques, notamment Prestige, Malta H, Toro et Kinanm. En 2011, Heineken devient propriétaire de la totalité de l'entreprise. 
+                            La BRANA contribue à la création d'emplois et à l'économie haïtienne. Elle célèbre ses 50 ans d'existence en 2023. 
+                            Aujourd'hui, elle demeure l'une des entreprises importantes du secteur des boissons en Haïti.</p>
+                        <p>Depuis 2011, le groupe Heineken est l’actionnaire majoritaire de la brasserie.</p>
+                        <img src="images/Pres.jpg" class="img-fluid rounded mt-3 zoomable" alt="Production de bière à la brasserie BRANA">
+                    </div>
+                    <div class="col-lg-6">
+                        <h2>Les grandes dates</h2>
+                        <ul class="chronologie list-unstyled">
+                            <li class="etape">
+                                <strong>1973</strong>
+                                <p class="mb-0">Création de la Brasserie Nationale d’Haïti.</p>
+                            </li>
+                            <li class="etape">
+                                <strong>1976</strong>
+                                <p class="mb-0">Lancement de la bière Prestige.</p>
+                            </li>
+                            <li class="etape">
+                                <strong>2011</strong>
+                                <p class="mb-0">Heineken porte sa participation à 95 %.</p>
+                            </li>
+                            <li class="etape">
+                                <strong>2018</strong>
+                                <p class="mb-0">Nouvelle ligne d’embouteillage et nouvelle étiquette bleue et rouge.</p>
+                            </li>
+                            <li class="etape">
+                                <strong>2026</strong>
+                                <p class="mb-0">Trois médailles d’or à Monde Sélection.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-sable">
+            <div class="container">
+                <h2 class="mb-4">Nos valeurs</h2>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm"><div class="card-body">
+                            <i class="bi bi-patch-check icone"></i>
+                            <h3 class="h5">Qualité</h3>
+                            <p class="mb-0">Un brassage suivi de près, du grain à la bouteille.</p>
+                        </div></div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm"><div class="card-body">
+                            <i class="bi bi-flag icone"></i>
+                            <h3 class="h5">Fierté haïtienne</h3>
+                            <p class="mb-0">Des marques nées en Haïti, aux couleurs du drapeau.</p>
+                        </div></div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm"><div class="card-body">
+                            <i class="bi bi-people icone"></i>
+                            <h3 class="h5">Proximité</h3>
+                            <p class="mb-0">Un réseau de distribution présent dans tout le pays.</p>
+                        </div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-brana">
+        <div class="container">
+            <div class="row gy-3">
+                <div class="col-md-6">
+                    <p class="footer-title">Brasserie Nationale d’Haïti</p>
+                    <p class="mb-0">Avenue Haile Selassie, Port-au-Prince, Haïti</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="contact.html" class="btn btn-outline-light btn-sm">Nous écrire</a>
+                </div>
+            </div>
+            <hr>
+            <p class="small mb-1">L’abus d’alcool est dangereux pour la santé. À consommer avec modération.</p>
+            <p class="small mb-0">© 2026 – Site réalisé dans un cadre académique (Université Quisqueya). Ce n’est pas le site officiel de BRANA.</p>
+        </div>
+    </footer>
+
+    <button type="button" id="boutonHaut" class="bouton-haut" aria-label="Retour en haut"><i class="bi bi-arrow-up"></i></button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/traductions.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
