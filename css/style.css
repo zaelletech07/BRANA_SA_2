@@ -1,0 +1,375 @@
+/* ==========================================================
+   BRANA – feuille de style
+   (Bootstrap est chargé avant ce fichier, dans le <head>)
+   ========================================================== */
+
+/* ---------- Couleurs et polices ---------- */
+:root {
+    --bleu: #00209f;
+    --bleu-fonce: #0a1a5c;
+    --rouge: #d21034;
+    --sable: #f3f5fa;
+    --encre: #151a33;
+}
+
+body {
+    font-family: "Barlow", sans-serif;
+    color: #0a1a5c;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand, .footer-title {
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 2.1rem;
+    margin-bottom: 1rem;
+}
+
+.bg-sable {
+    background-color: var(--sable);
+}
+
+/* ---------- Navigation ---------- */
+.navbar-brana {
+    background-color: #f3f5fa;
+    border-bottom: 4px solid var(--rouge);
+}
+
+.navbar-brana .navbar-brand {
+    color: #00209f;
+    font-size: 3.5rem;
+    letter-spacing: 0.06rem;
+}
+
+.navbar-brana .nav-link {
+    color: #00209f;
+    font-weight: 500;
+}
+
+.navbar-brana .nav-link:hover,
+.navbar-brana .nav-link.active {
+    color: #d21034;
+    box-shadow: inset 0 -3px 0 var(--rouge);
+}
+
+.navbar-brana .navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.6);
+    filter: invert(1);
+}
+
+/* ---------- Boutons ---------- */
+.btn-brana {
+    background-color: var(--rouge);
+    border-color: var(--rouge);
+    color: #fff;
+    font-weight: 500;
+}
+
+.btn-brana:hover,
+.btn-brana:focus {
+    background-color: #a80d29;
+    border-color: #a80d29;
+    color: #fff;
+}
+
+.btn-outline-brana {
+    border: 2px solid var(--bleu);
+    color: var(--bleu);
+    font-weight: 500;
+}
+
+.btn-outline-brana:hover {
+    background-color: var(--bleu);
+    color: #fff;
+}
+
+a:focus-visible,
+.btn:focus-visible,
+.form-control:focus,
+.form-select:focus {
+    outline: 3px solid var(--rouge);
+    outline-offset: 2px;
+}
+
+/* ---------- Carrousel de l'accueil ----------*/
+.carousel-item {
+    min-height: 70vh;
+}
+
+.slide-prestige {
+    background: linear-gradient(120deg, var(--bleu) 0%, var(--bleu-fonce) 100%);
+}
+
+.slide-malta {
+    background: linear-gradient(120deg, var(--bleu-fonce) 0%, #3b0a16 100%);
+}
+
+.slide-kinanm {
+    background: linear-gradient(120deg, var(--rouge) 0%, #7d0a20 100%);
+}
+
+.slide-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    min-height: 70vh;
+    padding-top: 3rem;
+    padding-bottom: 5rem;
+    color: #fff;
+}
+
+.slide-title {
+    max-width: 14ch;
+    font-size: clamp(2.6rem, 8vw, 5.5rem);
+    line-height: 1;
+}
+
+.slide-content .lead {
+    max-width: 40ch;
+    margin: 1rem 0 1.5rem;
+}
+
+/* ---------- Chiffres clés et icônes ---------- */
+.stat {
+    padding: 1rem 0.5rem;
+    border-top: 4px solid var(--rouge);
+    background-color: var(--sable);
+    font-size: 0.9rem;
+}
+
+.stat span {
+    display: block;
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 2.4rem;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--bleu);
+}
+
+.icone {
+    display: inline-block;
+    margin-bottom: 0.5rem;
+    font-size: 2rem;
+    color: var(--rouge);
+}
+
+.icone-petite {
+    margin-right: 0.4rem;
+    color: var(--rouge);
+}
+
+/* ---------- Pages intérieures ---------- */
+.page-banner {
+    padding: 4rem 0 3rem;
+    background-color: var(--bleu-fonce);
+    border-bottom: 4px solid var(--rouge);
+    color: #fff;
+}
+
+.page-banner h1 {
+    font-size: clamp(2.4rem, 6vw, 3.8rem);
+}
+
+/* Chronologie (page À propos) */
+.chronologie {
+    border-left: 4px solid var(--bleu);
+    padding-left: 1.2rem;
+}
+
+.etape {
+    position: relative;
+    margin-bottom: 1.2rem;
+}
+
+.etape::before {
+    content: "";
+    position: absolute;
+    left: -1.65rem;
+    top: 0.45rem;
+    width: 0.85rem;
+    height: 0.85rem;
+    border-radius: 50%;
+    background-color: var(--rouge);
+}
+
+.etape strong {
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 1.4rem;
+    color: var(--bleu);
+}
+
+/* Cartes de la page Services */
+.carte-service {
+    border: 0;
+    border-top: 4px solid var(--bleu);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease;
+}
+
+.carte-service:hover {
+    transform: translateY(-4px);
+}
+
+/* ---------- Pied de page ---------- */
+.footer-brana {
+    padding: 2.5rem 0 1.5rem;
+    background-color: var(--bleu-fonce);
+    border-top: 4px solid var(--rouge);
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.footer-title {
+    margin-bottom: 0.2rem;
+    font-size: 1.4rem;
+    color: #fff;
+}
+
+.footer-brana hr {
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* ---------- Accessibilité : respecte la réduction des animations ---------- */
+@media (prefers-reduced-motion: reduce) {
+    .carte-service {
+        transition: none;
+    }
+}
+
+/* ==========================================================
+   IMAGES ET BARRE DE NAVIGATION
+   ========================================================== */
+
+/* Images du carrousel : photo en fond, voile sombre par-dessus pour lire le texte */
+.carousel-item {
+    position: relative;
+}
+
+.slide-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.carousel-item::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.2) 100%);
+}
+
+.slide-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* Images des cartes (page Projets) */
+.card {
+    overflow: hidden;
+}
+
+.cadre-img {
+    aspect-ratio: 16 / 9;
+    background-color: var(--sable);
+    overflow: hidden;
+}
+
+.cadre-img img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Barre de navigation fixe : ombre quand on défile */
+.navbar-brana.scrolled {
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+
+/* ==========================================================
+   BOUTON RETOUR EN HAUT ET MODE SOMBRE
+   ========================================================== */
+
+.bouton-haut {
+    position: fixed;
+    right: 1.2rem;
+    bottom: 1.2rem;
+    z-index: 1030;
+    width: 46px;
+    height: 46px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    border-radius: 50%;
+    background-color: var(--rouge);
+    color: #fff;
+    font-size: 1.3rem;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+.bouton-haut.visible {
+    display: flex;
+}
+
+.bouton-haut:hover {
+    background-color: #a80d29;
+}
+
+/* Mode sombre : on change les couleurs de fond et de texte */
+[data-bs-theme="dark"] {
+    --sable: #fff;
+    --encre: #ffffff;
+    --bs-body-color: #ffffff;
+    --bs-heading-color: #ffffff;
+    --bs-secondary-color: rgba(255, 255, 255, 0.8);
+    --bs-body-color: #ffffff;
+}
+
+[data-bs-theme="dark"] .stat span,
+[data-bs-theme="dark"] .etape strong {
+    color: #8ea5ff;
+}
+
+[data-bs-theme="dark"] .btn-outline-brana {
+    border-color: #00209f;
+    color: #ffffff;
+}
+
+[data-bs-theme="dark"] .btn-outline-brana:hover {
+    background-color: #ffffff;
+    color: var(--bleu-fonce);
+}
+
+/* Boutons langue (KR) et thème (lune) du menu */
+#boutonLangue,
+#boutonTheme {
+    background-color: #00209f;
+    border-color: var(--bleu-fonce);
+    color: #fff;
+}
+
+#boutonLangue:hover,
+#boutonTheme:hover {
+    background-color: #d21034;
+    border-color: #fff;
+    color: var(--sable);
+}
+
+/* Mode sombre : texte en blanc */
+[data-bs-theme="dark"] body {
+    color: #ffffff;
+}
+
+[data-bs-theme="dark"] .btn-outline-brana {
+    border-color: #8ea5ff;
+    color: #8ea5ff;
+}
