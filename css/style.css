@@ -3,7 +3,7 @@
    (Bootstrap est chargé avant ce fichier, dans le <head>)
    ========================================================== */
 
-/* ---------- Couleurs et polices ---------- */
+/* ---------- Couleurs et polices --------- */
 :root {
     --bleu: #00209f;
     --bleu-fonce: #0a1a5c;
