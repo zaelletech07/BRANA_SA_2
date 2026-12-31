@@ -326,8 +326,8 @@ a:focus-visible,
 
 /* Mode sombre : on change les couleurs de fond et de texte */
 [data-bs-theme="dark"] {
-    --sable: #fff;
-    --encre: #ffffff;
+    --sable: #222e6d;
+    --encre: #222e6d;
     --bs-body-color: #ffffff;
     --bs-heading-color: #ffffff;
     --bs-secondary-color: rgba(255, 255, 255, 0.8);
